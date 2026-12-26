@@ -1,7 +1,7 @@
 # Luis Ramírez portfolio
 
-Plain HTML site. No build step.
+Plain HTML site. No build step. Every file sits at the top level of the repo.
 
 - `index.html` is the whole homepage.
-- Reports live in `reports/`. To add one, drop the PDF in that folder and add a row in the "Hands-on work" section of `index.html`.
-- Résumé lives in `resume/luis-ramirez-resume.pdf`. Replace that file to update it.
+- To add a report, upload the PDF here and add a row in the "Hands-on work" section of `index.html`.
+- To update the résumé or portfolio, replace `luis-ramirez-resume.pdf` or `luis-ramirez-portfolio.pdf` and keep the same name.

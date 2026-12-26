@@ -177,7 +177,7 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
     <h1>Luis Ramírez</h1>
     <div class="dateline">
       <span>Mechanical Engineering with a Psychology minor, New Jersey Institute of Technology</span>
-      <span>B.S./M.S. program, B.S. expected December 2027, GPA 3.24</span>
+      <span>B.S./M.S. program, B.S. expected December 2027, GPA 3.26</span>
     </div>
   </header>
 
@@ -197,7 +197,7 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
   <section id="work" aria-labelledby="work-h">
     <div class="sec-head">
       <h2 id="work-h">Selected work</h2>
-      <p>Four projects I can walk you through start to finish.</p>
+      <p>Five projects I can walk you through start to finish.</p>
     </div>
 
     <div class="sheets">
@@ -205,7 +205,7 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
         <div class="plate"><img src="machine-vise-drawing.webp" width="864" height="669" alt="Exploded assembly drawing of the bench machine vise with numbered balloons, bill of materials, and NJIT title block"></div>
         <div class="body">
           <h3>Machine vise, CAD and drawing package</h3>
-          <p>An eight-part bench vise modeled in SolidWorks and documented so a machinist could build and inspect every part from the sheets alone. Five-person team project. I helped produce the drawing set and checked teammates' sheets before submission.</p>
+          <p>An eight-part bench vise modeled in SolidWorks and documented so each part could be made from its drawing. Five-person team project. I helped produce the drawing set and checked the movable jaw and exploded assembly sheets.</p>
           <ul>
             <li>12 ANSI A sheets: 9 part drawings, an exploded assembly with BOM, and 2 assembly sections</li>
             <li>Fully constrained parametric parts that regenerate from new dimensions without broken references</li>
@@ -221,15 +221,35 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
         </div>
       </article>
 
+      <article class="sheet lead">
+        <div class="plate"><img src="wort-cooling-heat-exchanger.webp" width="1440" height="624" alt="Simulated temperature in three heat exchanger layouts: a single channel leaving at 52.5 °C, three branches at 12.3 °C, and the final six-branch design at 3.9 °C"></div>
+        <div class="body">
+          <h3>Wort cooling heat exchanger</h3>
+          <p>A channel layout that chills hot wort, the liquid that becomes beer, from 75 °C to 3.9 °C inside a 10 by 18 cm space. I led the three-person team, with John Wahba and Larimel Rosario.</p>
+          <ul>
+            <li>Ten layouts compared in CFD before choosing six parallel 3 mm branches</li>
+            <li>Pressure drop of 6.4 Pa against a 60 Pa limit</li>
+            <li>Model checked against a hand calculation and a separate Python solver before use</li>
+          </ul>
+          <div class="links"><a href="wort-cooling-heat-exchanger.pdf">Read the report (PDF)</a></div>
+        </div>
+        <div class="tb">
+          <div><small>Tools</small><b>MATLAB, QuickerSim, Gmsh</b></div>
+          <div><small>Type</small><b>CFD and heat transfer</b></div>
+          <div><small>Runs</small><b>26</b></div>
+          <div><small>Date</small><b>Fall 2026</b></div>
+        </div>
+      </article>
+
       <article class="sheet">
-        <div class="plate"><img src="simulation-validation-plot.webp" width="872" height="524" alt="Coupler point path of the Watt I linkage from Creo overlaid on the MATLAB model"></div>
+        <div class="plate"><img src="simulation-validation-plot.webp" width="1100" height="540" alt="Two plots of the linkage path from Creo and MATLAB. The curves differ when the coupler dimension differs, and overlap once it matches"></div>
         <div class="body">
           <h3>Simulations checked against hand calculations</h3>
-          <p>Three CAD analyses, each validated against an analytical model before trusting it: a six-link linkage, a finned heat sink, and a stepped steel shaft. Team project.</p>
+          <p>Three models, each tested on a case that can be solved by hand: a six-bar linkage, a heat sink fin, and a stepped steel shaft. Five-person team project.</p>
           <ul>
-            <li>Linkage path traced in Creo matched a MATLAB displacement model</li>
-            <li>Fin temperatures within about 5% of the fin equation, from 228.7 °F at the base to about 97 °F at the tip</li>
-            <li>Shaft fillet shear stress of 866 psi, within 5% of the stress-concentration hand calculation</li>
+            <li>Linkage path in Creo first disagreed with MATLAB, and the cause was one mismatched dimension</li>
+            <li>Fin temperatures within 6% of the standard fin equation</li>
+            <li>Peak shaft stress of 866 psi, within 3% of the hand calculation</li>
           </ul>
           <div class="links"><a href="design-analysis-validation.pdf">Read the report (PDF)</a></div>
         </div>
@@ -241,13 +261,13 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
       </article>
 
       <article class="sheet">
-        <div class="plate"><img src="gear-pump-efficiency.webp" width="1100" height="458" alt="Overall and volumetric efficiency of the gear pump plotted against pump head at 800, 1200, and 1600 rpm"></div>
+        <div class="plate"><img src="gear-pump-efficiency.webp" width="1200" height="498" alt="Left: overall efficiency of the gear pump rising to about 74% with head. Right: shaft power, useful power, and friction loss at 1600 rpm"></div>
         <div class="body">
           <h3>External gear pump performance testing</h3>
           <p>A lab test of a gear pump pumping hydraulic oil at 800, 1200, and 1600 rpm, closing the delivery valve in steps up to about 95 bar. Group lab with four teammates.</p>
           <ul>
             <li>Displacement of about 2.38 cm³ per revolution, found by extrapolating to zero head</li>
-            <li>Leakage (slip) never above 2.5% of the flow</li>
+            <li>Leakage of about 2.5% of the flow at most</li>
             <li>Overall efficiency rose with pressure to about 74%</li>
           </ul>
           <div class="links"><a href="gear-pump-testing.pdf">Read the report (PDF)</a></div>
@@ -298,12 +318,14 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
         <div class="row"><strong>5-inch housing cover, detailed drawing</strong><span>Six views on one B-size sheet per ASME Y14.5, 8 holes on a Ø4.750 in bolt circle</span><a href="housing-cover-drawing.pdf">PDF</a></div>
         <div class="row"><strong>Four-leg Jansen walking mechanism</strong><span>SolidWorks Motion study at 60 RPM; paired legs run exactly out of phase</span><a href="jansen-mechanism-motion.pdf">PDF</a></div>
         <div class="row"><strong>CPU heatsink thermal analysis</strong><span>Thermal FEA under a 50 W load: peak 63.9 °C, below the throttling range</span><a href="heatsink-thermal-analysis.pdf">PDF</a></div>
-        <div class="row"><strong>Engineering decisions and optimization</strong><span>Linear program for a two-coal blend: 411,887 lb of steam per hour at the optimum</span><a href="decision-making-optimization.pdf">PDF</a></div>
+        <div class="row"><strong>Getting more from less material</strong><span>MATLAB optimization of a bin, a heat exchanger, and a box: 7.7% less sheet metal for the same volume</span><a href="design-optimization.pdf">PDF</a></div>
+        <div class="row"><strong>Three engineering decisions</strong><span>Choosing a product line, a fuel mix, and a metal with numbers instead of a guess</span><a href="decision-making-optimization.pdf">PDF</a></div>
       </div>
       <div class="group">
-        <h3>Pumps and turbines</h3>
+        <h3>Pumps, turbines, and airflow</h3>
         <div class="row"><strong>Centrifugal pump testing</strong><span>Shut-off head of 28.2 m and 21% best efficiency at 3000 rpm</span><a href="centrifugal-pump-testing.pdf">PDF</a></div>
         <div class="row"><strong>Pelton wheel turbine testing</strong><span>Peak efficiency 47–54% across three heads, 34.9 W maximum output</span><a href="pelton-wheel-testing.pdf">PDF</a></div>
+        <div class="row"><strong>Cylinder drag in a wind tunnel</strong><span>Team lead. Pressure at 37 points shows the wake causes about 98% of the drag</span><a href="wind-tunnel-cylinder-drag.pdf">PDF</a></div>
       </div>
       <div class="group">
         <h3>Testing and strength of materials</h3>
@@ -333,6 +355,11 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
         <div class="row"><strong>Metallographic microanalysis</strong><span>Identified six unknown alloys from their microstructures</span><a href="metallography.pdf">PDF</a></div>
         <div class="row"><strong>Steels and copper alloys research</strong><span>Property data compiled from the ASM Handbooks</span><a href="materials-research.pdf">PDF</a></div>
         <div class="row"><strong>Penicillin manufacturing case study</strong><span>How industrial fermenters make an antibiotic at scale</span><a href="penicillin-case-study.pdf">PDF</a></div>
+      </div>
+      <div class="group">
+        <h3>Research and ideas</h3>
+        <div class="row"><strong>Handshake deals on construction sites</strong><span>Who pays when companies help each other without a contract? Safety research, case law, and a one-page agreement companies could use</span><a href="handshake-deals-construction.pdf">PDF</a></div>
+        <div class="row"><strong>Reusing Bitcoin mining heat</strong><span>Concept: feed the heat from Bitcoin miners into a geothermal power plant so it needs less brine</span><a href="bitcoin-geothermal-heat-recovery.pdf">PDF</a></div>
       </div>
     </div>
   </section>
@@ -368,7 +395,7 @@ footer{border-top:3px double var(--ink);padding:calc(var(--u)*2.5) 0 calc(var(--
           <li>SolidWorks<small>Parts, assemblies, drawings, BOMs</small></li>
           <li>SolidWorks Simulation and Motion<small>Static and thermal FEA, motion studies</small></li>
           <li>Creo Parametric<small>Parametric parts and assemblies</small></li>
-          <li>MATLAB<small>Calculations and plotting</small></li>
+          <li>MATLAB<small>Calculations, optimization, and CFD with QuickerSim</small></li>
           <li>Engineering drawings<small>Multiview, section, and auxiliary views per ASME Y14.5</small></li>
           <li>Microsoft Office<small>Word and Excel for reports and data</small></li>
           <li>English and Spanish<small>Fluent in both</small></li>
